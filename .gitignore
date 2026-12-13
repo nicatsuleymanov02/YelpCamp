@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+server/.env
+server/.mongo-data/
+*.log
+/freebuff-sites-build/

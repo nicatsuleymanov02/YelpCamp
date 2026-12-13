@@ -1,0 +1,178 @@
+// Otellər. Backend hazır olduqda GET /api/hotels ilə əvəz olunacaq.
+
+export const hotels = [
+  {
+    slug: 'caspian-view-baku',
+    name: 'Caspian View Baku',
+    citySlug: 'baki',
+    city: 'Bakı',
+    stars: 5,
+    price: 145,
+    rating: 4.9,
+    reviews: 842,
+    image: '/images/stays/caspian-view-baku.jpg',
+    tags: ['Dəniz mənzərəsi', 'Spa', 'İsti hovuz'],
+    summary:
+      'Bulvara 3 dəqiqə məsafədə, Xəzər mənzərəli müasir otel. Qışda isti hovuz və spa açıqdır.',
+  },
+  {
+    slug: 'flame-suite-baku',
+    name: 'Flame Suite',
+    citySlug: 'baki',
+    city: 'Bakı',
+    stars: 4,
+    price: 98,
+    rating: 4.7,
+    reviews: 517,
+    image: '/images/stays/flame-suite-baku.jpg',
+    tags: ['Şəhər mərkəzi', 'Panoramik otaq', 'Wi-Fi'],
+    summary:
+      'İçərişəhərə piyada məsafədə dizayn otel. Dam terrasında qarlı şəhər mənzərəsi.',
+  },
+  {
+    slug: 'seki-caravanserai',
+    name: 'Şəki Caravanserai',
+    citySlug: 'seki',
+    city: 'Şəki',
+    stars: 4,
+    price: 86,
+    rating: 4.8,
+    reviews: 364,
+    image: '/images/stays/seki-caravanserai.jpg',
+    tags: ['Tarixi bina', 'Həyət', 'Yerli mətbəx'],
+    summary:
+      'XVIII əsr karvansarayının bərpa olunmuş binasında, tağlı həyəti olan butik otel.',
+  },
+  {
+    slug: 'tufandag-mountain-lodge',
+    name: 'Tufandağ Mountain Lodge',
+    citySlug: 'qebele',
+    city: 'Qəbələ',
+    stars: 5,
+    price: 162,
+    rating: 4.9,
+    reviews: 611,
+    image: '/images/stays/tufandag-mountain-lodge.jpg',
+    tags: ['Dağ mənzərəsi', 'Şömine', 'Ailə'],
+    summary:
+      'Kanat yolunun yanında, qarlı meşə mənzərəli ağac lodjlar. Şömine və uşaq klubu var.',
+  },
+  {
+    slug: 'qabala-forest-resort',
+    name: 'Qabala Forest Resort',
+    citySlug: 'qebele',
+    city: 'Qəbələ',
+    stars: 4,
+    price: 118,
+    rating: 4.6,
+    reviews: 288,
+    image: '/images/stays/qabala-forest-resort.jpg',
+    tags: ['Meşə', 'Restoran', 'Parkinq'],
+    summary:
+      'Sıx meşə içində sakit kurort. Qışda geniş istirahət zalı və restoran açıqdır.',
+  },
+  {
+    slug: 'shahdag-peak-hotel',
+    name: 'Shahdag Peak Hotel',
+    citySlug: 'qusar',
+    city: 'Qusar',
+    stars: 5,
+    price: 175,
+    rating: 4.8,
+    reviews: 455,
+    image: '/images/stays/shahdag-peak-hotel.jpg',
+    tags: ['Xizək baxışı', 'Spa', 'Səhər yeməyi'],
+    summary:
+      'Xizək traslarına piyada məsafədə, qar mənzərəli otaqlar və isti hovuz.',
+  },
+  {
+    slug: 'quba-garden-hotel',
+    name: 'Quba Garden Hotel',
+    citySlug: 'quba',
+    city: 'Quba',
+    stars: 3,
+    price: 64,
+    rating: 4.5,
+    reviews: 197,
+    image: '/images/stays/quba-garden-hotel.jpg',
+    tags: ['Ailə', 'Parkinq', 'Səhər yeməyi'],
+    summary:
+      'Şəhər mərkəzində, alma bağlı həyəti olan səmimi ailə oteli.',
+  },
+  {
+    slug: 'shusha-palace',
+    name: 'Shusha Palace',
+    citySlug: 'susa',
+    city: 'Şuşa',
+    stars: 4,
+    price: 112,
+    rating: 4.8,
+    reviews: 216,
+    image: '/images/stays/shusha-palace.jpg',
+    tags: ['Tarixi mərkəz', 'Mənzərə', 'Restoran'],
+    summary:
+      'Cıdır düzünə yaxın, daş fasadlı yeni otel. Qışda isti zal və milli mətbəx.',
+  },
+  {
+    slug: 'lenkeran-sea-breeze',
+    name: 'Lənkəran Sea Breeze',
+    citySlug: 'lenkeran',
+    city: 'Lənkəran',
+    stars: 4,
+    price: 92,
+    rating: 4.6,
+    reviews: 331,
+    image: '/images/stays/lenkeran-sea-breeze.jpg',
+    tags: ['Dəniz kənarı', 'Hovuz', 'Ailə'],
+    summary:
+      'Çimərliyə birbaşa çıxışı olan otel. Qışda qapalı hovuz və çay süfrəsi.',
+  },
+  {
+    slug: 'lahic-eco-cottages',
+    name: 'Lahıc Eco Cottages',
+    citySlug: 'ismayilli',
+    city: 'İsmayıllı',
+    stars: 3,
+    price: 58,
+    rating: 4.7,
+    reviews: 124,
+    image: '/images/stays/lahic-eco-cottages.jpg',
+    tags: ['Eko turizm', 'Dağ', 'Sakitlik'],
+    summary:
+      'Lahıc yolunda taxta kotteclər. Bulaq suyu, təbii səhər yeməyi və qış sükutu.',
+  },
+  {
+    slug: 'kur-riverside-mingecevir',
+    name: 'Kür Riverside Hotel',
+    citySlug: 'mingecevir',
+    city: 'Mingəçevir',
+    stars: 4,
+    price: 84,
+    rating: 4.6,
+    reviews: 143,
+    image: '/images/stays/kur-riverside-mingecevir.jpg',
+    tags: ['Su mənzərəsi', 'Restoran', 'Parkinq'],
+    summary:
+      'Su anbarına baxan otaqlar, Bozdağ mənzərəsi olan terrass və sakit qış axşamları.',
+  },
+  {
+    slug: 'ilisu-dag-oteli',
+    name: 'İlısu Dağ Oteli',
+    citySlug: 'qax',
+    city: 'Qax',
+    stars: 3,
+    price: 72,
+    rating: 4.5,
+    reviews: 86,
+    image: '/images/stays/ilisu-dag-oteli.jpg',
+    tags: ['Dağ', 'Şömine', 'Kənd süfrəsi'],
+    summary:
+      'İlısu yolunda kiçik dağ oteli. Qışda şömine, yerli fındıq və isti çay.',
+  },
+]
+
+export const hotelCities = [...new Set(hotels.map((h) => h.city))]
+
+export function hotelsForCity(citySlug) {
+  return hotels.filter((h) => h.citySlug === citySlug)
+}
